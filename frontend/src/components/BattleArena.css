@@ -1,0 +1,121 @@
+.arena-shell {
+  width: min(980px, 94vw);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(14, 165, 233, 0.2), transparent 32%),
+    radial-gradient(circle at 85% 85%, rgba(251, 191, 36, 0.18), transparent 34%),
+    linear-gradient(165deg, #0b1220 0%, #121a2a 52%, #091122 100%);
+  box-shadow: 0 25px 90px rgba(2, 6, 23, 0.7);
+  padding: 28px;
+}
+
+.arena-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1.2fr 1fr;
+}
+
+@media (max-width: 900px) {
+  .arena-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stat-card {
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 16px;
+  padding: 16px;
+  background: rgba(15, 23, 42, 0.58);
+}
+
+.hp-text {
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 1;
+  margin-top: 8px;
+}
+
+.label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+}
+
+.value {
+  color: #e2e8f0;
+  font-weight: 700;
+}
+
+.input,
+.select {
+  width: 100%;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  color: #f8fafc;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-primary { background: #fbbf24; color: #111827; }
+.btn-attack { background: #ef4444; color: #fff; }
+.btn-defend { background: #22c55e; color: #052e16; }
+.btn-power { background: #38bdf8; color: #082f49; }
+.btn-ghost { background: transparent; color: #cbd5e1; border: 1px solid #334155; }
+
+.status {
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 13px;
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  color: #cbd5e1;
+}
+
+.link {
+  color: #38bdf8;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.log {
+  margin-top: 8px;
+  max-height: 200px;
+  overflow: auto;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(15, 23, 42, 0.6);
+  padding: 12px;
+}
+
+.log-item {
+  padding: 6px 0;
+  border-bottom: 1px dashed rgba(148, 163, 184, 0.15);
+  font-size: 13px;
+  color: #e2e8f0;
+}
+
+.log-item:last-child {
+  border-bottom: none;
+}
